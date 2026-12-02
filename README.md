@@ -49,6 +49,7 @@ The table below lists top commercial AI video platforms sorted by **Estimated Co
 | **[PixVerse](https://pixverse.ai/)** 🇨🇳 | Generative AI video creation platform for short viral clips and expressive motion models. | **~$100 Million+ Valuation** | $10/month (Standard plan) | 60 free credits daily + initial 90 signup credits (watermarked) |
 | **[Elai.io](https://elai.io/)** 🇺🇸 | AI avatar text-to-video platform for automated training video creation at scale. | **~$30 Million Valuation** | $23/month (Creator plan, annual) | 1 minute of total video render time on signup |
 | **[Colossyan](https://www.colossyan.com/)** 🇬🇧 | AI video presenter platform built specifically for workplace learning & corporate HR teams. | **~$25 Million Valuation** | $19/month (Starter plan, annual) | 20 minutes of video generation per month |
+| **[MakeTrend](https://maketrend.video)** | Pay-per-clip viral AI video trend generator (90+ templates like No Scrubs AI, Cow Shaking Head AI, Charlie Brown Christmas AI) from $0.99 per clip, 480p–1080p MP4 with original audio, no subscription or watermark. | Indie / Not disclosed | $0.99/clip (pay-per-clip, no subscription) | Pay-per-clip from $0.99 (no watermark, original audio) |
 
 ---
 
@@ -58,37 +59,37 @@ Open-weight video generation models have advanced dramatically. Self-hosting via
 
 Repositories are sorted below by **GitHub Stars_Count** (descending):
 
-- **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** [<img src="https://img.shields.io/github/stars/comfyanonymous/ComfyUI?style=social&color=white" alt="Stars"/>](https://github.com/comfyanonymous/ComfyUI/stargazers)  
+- **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** [<img src="https://img.shields.io/github/stars/comfyanonymous/ComfyUI?style=social&color=white" alt="Stars"/>](https://github.com/comfyanonymous/ComfyUI/stargazers)
   🎨 Node-based graphical interface and backend orchestration layer for running Wan, HunyuanVideo, LTX, CogVideoX, and Stable Video Diffusion workflows locally.
 
-- **[Open-Sora](https://github.com/hpcaitech/Open-Sora)** [<img src="https://img.shields.io/github/stars/hpcaitech/Open-Sora?style=social&color=white" alt="Stars"/>](https://github.com/hpcaitech/Open-Sora/stargazers)  
+- **[Open-Sora](https://github.com/hpcaitech/Open-Sora)** [<img src="https://img.shields.io/github/stars/hpcaitech/Open-Sora?style=social&color=white" alt="Stars"/>](https://github.com/hpcaitech/Open-Sora/stargazers)
   🚀 Fully open-source initiative providing transparent training pipelines and model weights aimed at democratizing Sora-level video generation.
 
-- **[Wan (Wan2.1 / Wan-Video)](https://github.com/Wan-Video)** [<img src="https://img.shields.io/github/stars/Wan-Video?style=social&color=white" alt="Stars"/>](https://github.com/Wan-Video/stargazers)  
+- **[Wan (Wan2.1 / Wan-Video)](https://github.com/Wan-Video)** [<img src="https://img.shields.io/github/stars/Wan-Video?style=social&color=white" alt="Stars"/>](https://github.com/Wan-Video/stargazers)
   🌟 State-of-the-art open-weight video generative model series (Apache 2.0). Exceptionally strong text-to-video & image-to-video fidelity and motion control.
 
-- **[CogVideo / CogVideoX](https://github.com/THUDM/CogVideo)** [<img src="https://img.shields.io/github/stars/THUDM/CogVideo?style=social&color=white" alt="Stars"/>](https://github.com/THUDM/CogVideo/stargazers)  
+- **[CogVideo / CogVideoX](https://github.com/THUDM/CogVideo)** [<img src="https://img.shields.io/github/stars/THUDM/CogVideo?style=social&color=white" alt="Stars"/>](https://github.com/THUDM/CogVideo/stargazers)
   🧠 Open text-to-video and image-to-video model series developed by THUDM featuring permissive licensing and strong research support.
 
-- **[Stable Video Diffusion (generative-models)](https://github.com/Stability-AI/generative-models)** [<img src="https://img.shields.io/github/stars/Stability-AI/generative-models?style=social&color=white" alt="Stars"/>](https://github.com/Stability-AI/generative-models/stargazers)  
+- **[Stable Video Diffusion (generative-models)](https://github.com/Stability-AI/generative-models)** [<img src="https://img.shields.io/github/stars/Stability-AI/generative-models?style=social&color=white" alt="Stars"/>](https://github.com/Stability-AI/generative-models/stargazers)
   🔬 Stability AI's foundational open image-to-video latent diffusion models and motion architecture.
 
-- **[HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo)** [<img src="https://img.shields.io/github/stars/Tencent-Hunyuan/HunyuanVideo?style=social&color=white" alt="Stars"/>](https://github.com/Tencent-Hunyuan/HunyuanVideo/stargazers)  
+- **[HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo)** [<img src="https://img.shields.io/github/stars/Tencent-Hunyuan/HunyuanVideo?style=social&color=white" alt="Stars"/>](https://github.com/Tencent-Hunyuan/HunyuanVideo/stargazers)
   🐉 Tencent’s open systematic framework for large video generation, known for high motion physics and quality in the open-weight community.
 
-- **[AnimateDiff](https://github.com/guoyww/AnimateDiff)** [<img src="https://img.shields.io/github/stars/guoyww/AnimateDiff?style=social&color=white" alt="Stars"/>](https://github.com/guoyww/AnimateDiff/stargazers)  
+- **[AnimateDiff](https://github.com/guoyww/AnimateDiff)** [<img src="https://img.shields.io/github/stars/guoyww/AnimateDiff?style=social&color=white" alt="Stars"/>](https://github.com/guoyww/AnimateDiff/stargazers)
   🎞️ Plug-and-play motion module for animating personalized Stable Diffusion text-to-image models without retraining.
 
-- **[LTX-Video](https://github.com/Lightricks/LTX-Video)** [<img src="https://img.shields.io/github/stars/Lightricks/LTX-Video?style=social&color=white" alt="Stars"/>](https://github.com/Lightricks/LTX-Video/stargazers)  
+- **[LTX-Video](https://github.com/Lightricks/LTX-Video)** [<img src="https://img.shields.io/github/stars/Lightricks/LTX-Video?style=social&color=white" alt="Stars"/>](https://github.com/Lightricks/LTX-Video/stargazers)
   ⚡ Real-time open video generation model by Lightricks optimized for fast inference speed and lower VRAM usage.
 
-- **[Mochi 1](https://github.com/genmoai/models)** [<img src="https://img.shields.io/github/stars/genmoai/models?style=social&color=white" alt="Stars"/>](https://github.com/genmoai/models/stargazers)  
+- **[Mochi 1](https://github.com/genmoai/models)** [<img src="https://img.shields.io/github/stars/genmoai/models?style=social&color=white" alt="Stars"/>](https://github.com/genmoai/models/stargazers)
   🍬 Open video generation model architecture by Genmo focused on high-fidelity motion and prompt adherence.
 
-- **[Awesome Video Diffusion Models](https://github.com/showlab/Awesome-Video-Diffusion)** [<img src="https://img.shields.io/github/stars/showlab/Awesome-Video-Diffusion?style=social&color=white" alt="Stars"/>](https://github.com/showlab/Awesome-Video-Diffusion/stargazers)  
+- **[Awesome Video Diffusion Models](https://github.com/showlab/Awesome-Video-Diffusion)** [<img src="https://img.shields.io/github/stars/showlab/Awesome-Video-Diffusion?style=social&color=white" alt="Stars"/>](https://github.com/showlab/Awesome-Video-Diffusion/stargazers)
   📚 Curated research catalog tracking video diffusion papers, benchmarks, and model developments.
 
-- **[ShortSmash](https://github.com/hydope/shortsmash)** [<img src="https://img.shields.io/github/stars/hydope/shortsmash?style=social&color=white" alt="Stars"/>](https://github.com/hydope/shortsmash/stargazers)  
+- **[ShortSmash](https://github.com/hydope/shortsmash)** [<img src="https://img.shields.io/github/stars/hydope/shortsmash?style=social&color=white" alt="Stars"/>](https://github.com/hydope/shortsmash/stargazers)
   🎬 Open-source prompt-to-published short-video pipeline: AI script, neural voiceover in 50 languages, AI-verified stock footage, karaoke captions, and one-click publish to 10 platforms.
 
 ---
